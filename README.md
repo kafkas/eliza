@@ -22,3 +22,9 @@ Usual reconnect flow after restarting the VM:
 2. Run `gcloud compute ssh openclaw-gateway --zone=us-central1-a`
 3. If you see `REMOTE HOST IDENTIFICATION HAS CHANGED`, run the `ssh-keygen -R ...` command using the exact `compute.<number>` shown in the error, then rerun the first two commands
 4. Reopen the Cursor Remote SSH window
+
+Control UI
+
+```bash
+gcloud compute ssh openclaw-gateway --zone=us-central1-a -- -N -L 18789:127.0.0.1:18789
+```
